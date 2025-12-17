@@ -1,0 +1,12 @@
+# Ignore large data files
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+*.gtf
+*.fa
+
+# Ignore R system files
+.RData
+.Rhistory
+
